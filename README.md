@@ -15,12 +15,6 @@
 
 <table style="border: none; width: 100%;">
   <tr>
-    <th style="text-align:left;">GitHub Stats Overview</th>
-    <td style="border: none; text-align: center; width: 50%; padding-left: 10px;">
-      <img src="https://github-readme-stats.vercel.app/api?username=rggoria&count_private=true&show_icons=true&hide_title=true" width="100%" />
-    </td>
-  </tr>
-  <tr>
     <th style="text-align:left;">Most Used Programming Languages</th>
     <td style="border: none; text-align: center; width: 50%; padding-left: 10px;">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rggoria&hide_title=true&layout=compact" width="100%" />
